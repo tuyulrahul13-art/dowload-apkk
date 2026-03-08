@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Download APK Gratis</title>
+
+<style>
+body{
+font-family: Arial;
+background:#f2f2f2;
+text-align:center;
+}
+
+.box{
+background:white;
+width:80%;
+margin:60px auto;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.btn{
+display:inline-block;
+padding:15px 30px;
+font-size:18px;
+color:white;
+background:#2196F3;
+text-decoration:none;
+border-radius:8px;
+}
+
+.download{
+background:#4CAF50;
+display:none;
+}
+
+.timer{
+font-size:22px;
+color:red;
+}
+</style>
+
+<script>
+
+var time = 5;
+
+function startTimer(){
+var countdown = setInterval(function(){
+
+time--;
+document.getElementById("timer").innerHTML = time;
+
+if(time <= 0){
+clearInterval(countdown);
+document.getElementById("downloadBtn").style.display="inline-block";
+document.getElementById("wait").style.display="none";
+}
+
+},1000);
+}
+
+function openAd(){
+window.open("https://www.effectivegatecpm.com/z8msrbqh4?key=f79aac312a389737809bc673abd1e72d");
+}
+
+window.onload=function(){
+startTimer();
+setTimeout(openAd,2000);
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Download Apk Baca Manhwa</h2>
+
+<p>Link download sedang disiapkan...</p>
+
+<p id="wait">
+Silakan tunggu <span class="timer" id="timer">5</span> detik
+</p>
+
+<br>
+
+<a id="downloadBtn" class="btn download" href="https://bicolink.com/XXNfH4z2">
+Download APK
+</a>
+
+</div>
+
+</body>
+</html>
